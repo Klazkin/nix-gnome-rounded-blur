@@ -1,5 +1,8 @@
 # Nixos flake for `gnome-rounded-blur`
 
+> [!NOTE]
+> Archived: Blur my shell now natively comes with to gnome-rounded-blur 
+
 This is a nix flake for [GNOME Rounded Blur](https://github.com/kancko/gnome-rounded-blur).
 
 ## Installation
